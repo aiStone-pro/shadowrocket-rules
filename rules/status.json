@@ -1,13 +1,13 @@
 {
-  "updated_at_utc": "2026-12-10T08:18:32+00:00",
+  "updated_at_utc": "2026-12-11T09:44:36+00:00",
   "approved_scope_count": 219,
   "direct_rules": 219,
-  "ad_rules": 102453,
+  "ad_rules": 103529,
   "outside_scope_rules_ignored": 5882,
   "direct_sha256": "847fe5f3f593f3f019c770e5c5c4e12d3d404c6ade46a39623680b269eeaed08",
-  "ads_sha256": "0d8ea2be8266a80a30150a7bf18d4b8cfdb7f837ad36dc98110a358bb8604ad3",
+  "ads_sha256": "f42c00c95204b165538bbc06dbd4f198fd6c23b478120a6ff07720848caa44be",
   "ad_source": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt",
-  "ad_source_sha256": "263423a0abded3380c5abb0942021e6e065dc48d48b302081888c6765b2604b4",
+  "ad_source_sha256": "bb6a1c194835207afb11c14665e3bfaa243900c70cecda2217febc807052a84e",
   "sources": [
     {
       "name": "WeChat",
